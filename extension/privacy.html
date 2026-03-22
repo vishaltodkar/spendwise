@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Spendwise</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.7; }
+    h1 { color: #1a202c; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+    h2 { color: #2d3748; margin-top: 30px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    .updated { color: #718096; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: March 2026</p>
+
+  <h2>Overview</h2>
+  <p>Spendwise is a fully local Chrome extension. <strong>All your data stays on your device.</strong> We do not collect, transmit, or store any personal data on external servers.</p>
+
+  <h2>Data We Access</h2>
+  <ul>
+    <li><strong>Order history:</strong> We read your order history from Zomato, Swiggy, Blinkit, and Zepto when you visit those websites. This data is stored locally in your browser's IndexedDB.</li>
+    <li><strong>Cookies:</strong> We read authentication cookies from supported platforms solely to authenticate API requests for fetching your order history. We never store, copy, or transmit cookies.</li>
+  </ul>
+
+  <h2>Data Storage</h2>
+  <ul>
+    <li>All order data is stored in <strong>IndexedDB</strong> in your browser — never on any external server.</li>
+    <li>Small configuration (budget settings, preferences) is stored in <strong>chrome.storage.local</strong>.</li>
+    <li>You can delete all your data at any time through the dashboard settings.</li>
+  </ul>
+
+  <h2>Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do not collect analytics or telemetry.</li>
+    <li>We do not send data to any server.</li>
+    <li>We do not share data with third parties.</li>
+    <li>We do not use tracking or advertising.</li>
+  </ul>
+
+  <h2>Permissions Explained</h2>
+  <ul>
+    <li><strong>storage:</strong> To save your order data and preferences locally.</li>
+    <li><strong>cookies:</strong> To read authentication tokens for fetching order history from food delivery platforms.</li>
+    <li><strong>scripting:</strong> To re-trigger order extraction when you click the Sync button.</li>
+    <li><strong>Host permissions (zomato.com, swiggy.com, blinkit.com, zepto.com):</strong> To run content scripts that extract order data from these specific websites.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For privacy questions, please open an issue on our GitHub repository.</p>
+</body>
+</html>

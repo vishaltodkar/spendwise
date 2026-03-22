@@ -1,0 +1,15 @@
+﻿node_modules/
+.tmp/
+.DS_Store
+.env
+.env.*
+coverage/
+.idea/
+.vscode/
+*.zip
+logo-generator.html
+resize-icons.js
+resize-screenshots.js
+create-promo.js
+create-marquee.js
+.claude/

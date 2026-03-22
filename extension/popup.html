@@ -1,0 +1,83 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spendwise</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header class="header">
+        <div class="logo">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#FF6B6B" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 17L12 22L22 17" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 12L12 17L22 12" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <h1>Spendwise</h1>
+            <p class="subtitle">Track your spending across platforms</p>
+          </div>
+        </div>
+      </header>
+
+      <section id="stats-section" class="stats-section"></section>
+
+      <section class="platforms">
+        <h2>Supported Platforms</h2>
+        <div class="platform-grid">
+          <div class="platform-card" data-platform="zomato">
+            <div class="platform-icon" style="background: linear-gradient(135deg, #E23744 0%, #C62828 100%);">Z</div>
+            <span>Zomato</span>
+          </div>
+          <div class="platform-card" data-platform="swiggy">
+            <div class="platform-icon" style="background: linear-gradient(135deg, #FC8019 0%, #E67700 100%);">S</div>
+            <span>Swiggy</span>
+          </div>
+          <div class="platform-card" data-platform="blinkit">
+            <div class="platform-icon" style="background: linear-gradient(135deg, #54B226 0%, #3D8B1F 100%);">B</div>
+            <span>Blinkit</span>
+          </div>
+          <div class="platform-card" data-platform="zepto">
+            <div class="platform-icon" style="background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);">Ze</div>
+            <span>Zepto</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="sync-btn" class="primary-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21.5 2V8M21.5 8H15.5M21.5 8L18 4.5C16.7494 3.2506 15.1504 2.40812 13.4047 2.08643C11.6591 1.76474 9.85027 1.97932 8.22513 2.7012C6.59999 3.42308 5.23171 4.61928 4.30191 6.12589C3.37211 7.6325 2.92356 9.38122 3.01467 11.1486M2.5 22V16M2.5 16H8.5M2.5 16L6 19.5C7.25059 20.7494 8.84959 21.5919 10.5953 21.9136C12.3409 22.2353 14.1497 22.0207 15.7749 21.2988C17.4 20.5769 18.7683 19.3807 19.6981 17.8741C20.6279 16.3675 21.0764 14.6188 20.9853 12.8514" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Sync Latest Orders
+        </button>
+        <button id="dashboard-btn" class="secondary-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 13H11V3H3V13ZM3 21H11V15H3V21ZM13 21H21V11H13V21ZM13 3V9H21V3H13Z" fill="currentColor"/>
+          </svg>
+          View Dashboard
+        </button>
+      </section>
+
+      <section id="status" class="status-section"></section>
+
+      <footer class="popup-footer">
+        <div class="trust-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#48BB78" stroke="#38A169" stroke-width="1.5"/>
+            <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>100% Local &mdash; No data leaves your device</span>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html" target="_blank">Privacy Policy</a>
+          <span class="dot">&middot;</span>
+          <a href="mailto:vishaltodkar07@gmail.com">Feedback</a>
+        </div>
+      </footer>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

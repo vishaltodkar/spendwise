@@ -1,0 +1,29 @@
+{
+  "name": "spendwise",
+  "version": "3.1.0",
+  "description": "Chrome extension to track your expenses across Zomato, Swiggy, Blinkit, Zepto and more. Fully local — all data stays on your device.",
+  "private": true,
+  "scripts": {
+    "build:dashboard": "cd dashboard && npm run build",
+    "build:scripts": "esbuild extension/content-scripts/src/zomato.js extension/content-scripts/src/swiggy.js extension/content-scripts/src/blinkit.js extension/content-scripts/src/zepto.js --bundle --outdir=extension/content-scripts/dist --format=iife",
+    "build": "npm run build:scripts && npm run build:dashboard",
+    "dev:dashboard": "cd dashboard && npm run dev",
+    "install:dashboard": "cd dashboard && npm install"
+  },
+  "keywords": [
+    "food",
+    "expense",
+    "tracker",
+    "chrome-extension",
+    "zomato",
+    "swiggy",
+    "blinkit",
+    "zepto"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.27.4",
+    "sharp": "^0.34.5"
+  }
+}

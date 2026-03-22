@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "Spendwise",
+  "version": "3.1",
+  "description": "Track your expenses across Zomato, Swiggy, Blinkit, Zepto and more — automatically. Fully local, all data stays on your device.",
+  "author": "Vishal",
+
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+
+  "permissions": [
+    "storage",
+    "scripting",
+    "cookies"
+  ],
+
+  "host_permissions": [
+    "*://*.zomato.com/*",
+    "*://*.swiggy.com/*",
+    "*://prod-api.swiggy.com/*",
+    "*://*.blinkit.com/*",
+    "*://*.zepto.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.zomato.com/*"],
+      "js": ["content-scripts/dist/zomato.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": ["*://*.swiggy.com/*"],
+      "js": ["content-scripts/dist/swiggy.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": ["*://*.blinkit.com/*"],
+      "js": ["content-scripts/dist/blinkit.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": ["*://*.zepto.com/*"],
+      "js": ["content-scripts/dist/zepto.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Spendwise",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  }
+}
