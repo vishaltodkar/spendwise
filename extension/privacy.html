@@ -15,41 +15,57 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: March 2026</p>
+  <p class="updated">Last updated: August 2026</p>
 
   <h2>Overview</h2>
-  <p>Spendwise is a fully local Chrome extension. <strong>All your data stays on your device.</strong> We do not collect, transmit, or store any personal data on external servers.</p>
+  <p>Spendwise is a local-first browser extension. <strong>By default, all your order and spending data is stored only on your device</strong> (in your browser) and is never sent to us or any third party.</p>
+  <p>There is one optional exception: the <strong>AI Coach</strong> feature. Only when you choose to use it, a summary of your spending and the message you type are sent off your device so the AI can answer you (see "AI Coach (Optional)" below). AI Coach is not required to use the extension.</p>
 
   <h2>Data We Access</h2>
   <ul>
-    <li><strong>Order history:</strong> We read your order history from Zomato, Swiggy, Blinkit, and Zepto when you visit those websites. This data is stored locally in your browser's IndexedDB.</li>
-    <li><strong>Cookies:</strong> We read authentication cookies from supported platforms solely to authenticate API requests for fetching your order history. We never store, copy, or transmit cookies.</li>
+    <li><strong>Order history:</strong> When you visit a supported platform — Zomato, Swiggy, Blinkit, Zepto, BookMyShow, Amazon, Flipkart, and Myntra — Spendwise reads your own order history from that site (order dates, amounts, item/restaurant names, and order status). This is stored locally in your browser's IndexedDB.</li>
+    <li><strong>Authentication:</strong> To fetch your order history, requests reuse the session you are already logged into on each platform (your existing cookies). We never store, copy, or transmit your login cookies or passwords.</li>
   </ul>
 
   <h2>Data Storage</h2>
   <ul>
-    <li>All order data is stored in <strong>IndexedDB</strong> in your browser — never on any external server.</li>
-    <li>Small configuration (budget settings, preferences) is stored in <strong>chrome.storage.local</strong>.</li>
-    <li>You can delete all your data at any time through the dashboard settings.</li>
+    <li>All order data is stored in <strong>IndexedDB</strong> in your browser — never on our servers.</li>
+    <li>Small configuration (budget settings, preferences, AI Coach settings) is stored in <strong>chrome.storage.local</strong> on your device.</li>
+    <li>You can delete all your data at any time from the dashboard settings.</li>
+  </ul>
+
+  <h2>AI Coach (Optional)</h2>
+  <p>Spendwise includes an optional AI Coach that answers questions about your spending in natural language. It is <strong>off until you use it</strong>. When you send a message to the AI Coach, the following is transmitted off your device:</p>
+  <ul>
+    <li>A <strong>summary of your spending</strong> (such as totals, top merchants/restaurants, category and monthly trends) and the <strong>question you typed</strong>.</li>
+    <li>The data is processed by <strong>Google's Gemini AI model</strong> to generate a response.</li>
+  </ul>
+  <p>There are two ways the AI Coach can run, depending on your settings:</p>
+  <ul>
+    <li><strong>Default (hosted) mode:</strong> Your message and spending summary are sent to Spendwise's own backend service (hosted on Amazon Web Services), which forwards them to Google Gemini and returns the answer. The backend uses this data only to generate your response and to enforce basic usage limits; it is not sold or shared for advertising.</li>
+    <li><strong>Bring-your-own-key mode:</strong> If you enter your own Google Gemini API key (stored locally on your device), your message and spending summary are sent directly from your browser to Google Gemini using your key, and do not pass through the Spendwise backend.</li>
+  </ul>
+  <ul>
+    <li>We do not send your full raw order list, delivery addresses, phone numbers, or payment-card details to the AI.</li>
+    <li>Data sent to Google Gemini is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms</a>.</li>
+    <li>If you never use the AI Coach, none of your data ever leaves your device.</li>
   </ul>
 
   <h2>Data We Do NOT Collect</h2>
   <ul>
-    <li>We do not collect analytics or telemetry.</li>
-    <li>We do not send data to any server.</li>
-    <li>We do not share data with third parties.</li>
-    <li>We do not use tracking or advertising.</li>
+    <li>We do not collect analytics or telemetry about your browsing.</li>
+    <li>We do not use tracking or advertising, and we do not sell your data.</li>
+    <li>Outside of the optional AI Coach feature described above, we do not transmit your data to any server.</li>
   </ul>
 
   <h2>Permissions Explained</h2>
   <ul>
-    <li><strong>storage:</strong> To save your order data and preferences locally.</li>
-    <li><strong>cookies:</strong> To read authentication tokens for fetching order history from food delivery platforms.</li>
-    <li><strong>scripting:</strong> To re-trigger order extraction when you click the Sync button.</li>
-    <li><strong>Host permissions (zomato.com, swiggy.com, blinkit.com, zepto.com):</strong> To run content scripts that extract order data from these specific websites.</li>
+    <li><strong>storage:</strong> To save your order data and preferences locally on your device.</li>
+    <li><strong>scripting:</strong> To re-run order extraction on a supported site when you click Sync.</li>
+    <li><strong>Host permissions</strong> (zomato.com, swiggy.com, blinkit.com, zepto.com, bookmyshow.com, amazon.in, flipkart.com, myntra.com): To run content scripts that read your order history from these specific sites.</li>
   </ul>
 
   <h2>Contact</h2>
-  <p>For privacy questions, please open an issue on our GitHub repository.</p>
+  <p>For privacy questions, contact <a href="mailto:vishaltodkar07@gmail.com">vishaltodkar07@gmail.com</a> or open an issue on our GitHub repository.</p>
 </body>
 </html>
